@@ -8,7 +8,7 @@ I am **Subash Singh Bist**, a passionate Cybersecurity Student dedicated to Ethi
 
 💬 Ask me about: Network Pentesting, Web App Security, SIEM, and Digital Forensics.
 
-📄 Know about my experiences: [My LinkedIn Profile](https://linkedin.com/in/Subash Bist)
+📄 Know about my experiences: [My LinkedIn Profile](https://www.linkedin.com/in/subash-bist-b84850344/)
 
 ⚡ Fun fact: I love solving CTF challenges on Hack The Box and TryHackMe during my free time!
 
@@ -48,7 +48,7 @@ I am **Subash Singh Bist**, a passionate Cybersecurity Student dedicated to Ethi
 
 ## 🌐 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Subash Bist)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subash-bist-b84850344/)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/https://www.linkedin.com/in/subash-bist-b84850344/)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/your_username)
 [![Hack The Box](https://img.shields.io/badge/Hack_The_Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)](https://app.hackthebox.com/profile/your_id)
